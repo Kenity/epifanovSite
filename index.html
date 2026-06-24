@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Банк-Навигатор | Екатеринбург</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="map"></div>
+
+    <div id="historyModal" class="modal-overlay" style="display:none;">
+        <div class="modal-card">
+            <h3>История маршрутов</h3>
+            <ul id="historyList" class="history-list"></ul>
+            <button id="closeHistory" class="btn-primary">Закрыть</button>
+        </div>
+    </div>
+
+    <div id="reviewsModal" class="modal-overlay" style="display:none;">
+        <div class="modal-card modal-wide">
+            <h3 id="reviewsModalTitle">Отзывы</h3>
+            <div id="reviewsList" class="reviews-list"></div>
+            <div id="reviewFormWrap" class="review-form-wrap hidden">
+                <h4>Оставить отзыв</h4>
+                <select id="reviewRating">
+                    <option value="5">★★★★★</option>
+                    <option value="4">★★★★☆</option>
+                    <option value="3">★★★☆☆</option>
+                    <option value="2">★★☆☆☆</option>
+                    <option value="1">★☆☆☆☆</option>
+                </select>
+                <textarea id="reviewText" rows="3" placeholder="Ваш отзыв..."></textarea>
+                <button id="submitReview" class="btn-primary">Отправить</button>
+            </div>
+            <p id="reviewLoginHint" class="review-hint hidden">Войдите, чтобы оставить отзыв</p>
+            <button id="closeReviews" class="btn-secondary">Закрыть</button>
+        </div>
+    </div>
+
+    <div class="top-panel">
+        <div class="logo">📍 Банк-Навигатор</div>
+        <div class="top-controls">
+            <select id="typeFilter" class="top-select">
+                <option value="all">Все объекты</option>
+                <option value="office">Отделения</option>
+                <option value="atm">Банкоматы</option>
+            </select>
+            <select id="statusFilter" class="top-select">
+                <option value="all">Все статусы</option>
+                <option value="works">Работает</option>
+                <option value="maintenance">Недоступен</option>
+            </select>
+        </div>
+        <div class="top-right">
+            <button id="historyBtn" class="top-btn">История</button>
+            <nav id="authNav" class="auth-nav"></nav>
+        </div>
+    </div>
+
+    <button id="locateBtn" class="locate-btn" title="Найти меня">📍</button>
+
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU&apikey=38e2b31e-7ce9-4565-b7ef-bc0e0b87296c" type="text/javascript"></script>
+    <script src="common.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

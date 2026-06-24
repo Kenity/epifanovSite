@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход | Банк-Навигатор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <h1>Банк-Навигатор</h1>
+            <p class="auth-subtitle">Вход и регистрация</p>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Вход</button>
+                <button class="auth-tab" data-tab="register">Регистрация</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <label>Email</label>
+                <input type="email" id="loginEmail" required placeholder="user@mail.ru">
+                <label>Пароль</label>
+                <input type="password" id="loginPassword" required placeholder="••••••">
+                <button type="submit" class="btn-primary">Войти</button>
+            </form>
+
+            <form id="registerForm" class="auth-form hidden">
+                <label>Имя</label>
+                <input type="text" id="regName" placeholder="Иван Иванов">
+                <label>Email</label>
+                <input type="email" id="regEmail" required placeholder="user@mail.ru">
+                <label>Телефон</label>
+                <input type="tel" id="regPhone" placeholder="+7 (999) 000-00-00">
+                <label>Пароль</label>
+                <input type="password" id="regPassword" required minlength="6" placeholder="Минимум 6 символов">
+                <button type="submit" class="btn-primary">Зарегистрироваться</button>
+            </form>
+
+            <p id="authError" class="auth-error"></p>
+            <a href="index.html" class="auth-back">← На карту</a>
+        </div>
+    </div>
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

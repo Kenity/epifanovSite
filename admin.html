@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель | Банк-Навигатор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+    <header class="page-header">
+        <a href="index.html" class="page-logo">📍 Банк-Навигатор</a>
+        <nav id="authNav" class="page-nav"></nav>
+    </header>
+
+    <main class="page-content">
+        <h2>Админ-панель</h2>
+
+        <section class="stats-grid" id="adminStats">
+            <div class="stat-card"><span class="stat-num" id="statUsers">—</span><span class="stat-label">Пользователей</span></div>
+            <div class="stat-card"><span class="stat-num" id="statRoutes">—</span><span class="stat-label">Маршрутов</span></div>
+            <div class="stat-card"><span class="stat-num" id="statReviews">—</span><span class="stat-label">Отзывов</span></div>
+        </section>
+
+        <section class="card">
+            <h3>Отзывы</h3>
+            <div id="adminReviews" class="admin-list"></div>
+        </section>
+
+        <section class="card">
+            <h3>Пользователи</h3>
+            <div id="adminUsers" class="admin-list"></div>
+        </section>
+    </main>
+
+    <script src="common.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
